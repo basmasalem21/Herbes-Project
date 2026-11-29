@@ -1,0 +1,805 @@
+{
+    "العسل": {
+        "parent_name": "العسل",
+        "start_page": 19,
+        "end_page": 31,
+        "aliases": [
+            "عسل",
+            "عسل النحل"
+        ]
+    },
+    "الثوم": {
+        "parent_name": "الثوم",
+        "start_page": 32,
+        "end_page": 39,
+        "aliases": [
+            "ثوم",
+            "التوم",
+            "توم"
+        ]
+    },
+    "البصل": {
+        "parent_name": "البصل",
+        "start_page": 40,
+        "end_page": 50,
+        "aliases": [
+            "بصل"
+        ]
+    },
+    "الحبة السوداء": {
+        "parent_name": "الحبة السوداء",
+        "start_page": 51,
+        "end_page": 61,
+        "aliases": [
+            "حبة السوداء",
+            "حبة البركة"
+        ]
+    },
+    "البابونج": {
+        "parent_name": "البابونج",
+        "start_page": 62,
+        "end_page": 64,
+        "aliases": [
+            "الأقحوان",
+            "أقحوان",
+            "بابونج"
+        ]
+    },
+    "البقدونس": {
+        "parent_name": "البقدونس",
+        "start_page": 65,
+        "end_page": 66,
+        "aliases": [
+            "بقدونس"
+        ]
+    },
+    "الملح": {
+        "parent_name": "الملح",
+        "start_page": 67,
+        "end_page": 68,
+        "aliases": [
+            "التمر",
+            "تمر",
+            "ملح"
+        ]
+    },
+    "طلع النخيل": {
+        "parent_name": "طلع النخيل",
+        "start_page": 69,
+        "end_page": 69,
+        "aliases": []
+    },
+    "الترمس": {
+        "parent_name": "الترمس",
+        "start_page": 70,
+        "end_page": 71,
+        "aliases": [
+            "ترمس"
+        ]
+    },
+    "التوت": {
+        "parent_name": "التوت",
+        "start_page": 72,
+        "end_page": 73,
+        "aliases": [
+            "توت"
+        ]
+    },
+    "التمر الهندي": {
+        "parent_name": "التمر الهندي",
+        "start_page": 74,
+        "end_page": 75,
+        "aliases": [
+            "الحمص",
+            "حمص",
+            "تمر الهندي",
+            "تمر هندي"
+        ]
+    },
+    "التيلو": {
+        "parent_name": "التيلو",
+        "start_page": 76,
+        "end_page": 77,
+        "aliases": [
+            "الزيزفون",
+            "زيزفون",
+            "تيلو",
+            "تيليو"
+        ]
+    },
+    "التين": {
+        "parent_name": "التين",
+        "start_page": 78,
+        "end_page": 79,
+        "aliases": [
+            "تين"
+        ]
+    },
+    "الجرجير": {
+        "parent_name": "الجرجير",
+        "start_page": 80,
+        "end_page": 81,
+        "aliases": [
+            "جرجير"
+        ]
+    },
+    "الجزر الأصفر": {
+        "parent_name": "الجزر الأصفر",
+        "start_page": 82,
+        "end_page": 83,
+        "aliases": [
+            "الجزر التمري",
+            "جزر التمري",
+            "جزر الأصفر"
+        ]
+    },
+    "الجوافة": {
+        "parent_name": "الجوافة",
+        "start_page": 84,
+        "end_page": 85,
+        "aliases": [
+            "جوافة"
+        ]
+    },
+    "جوز الطيب": {
+        "parent_name": "جوز الطيب",
+        "start_page": 86,
+        "end_page": 86,
+        "aliases": []
+    },
+    "الجميز": {
+        "parent_name": "الجميز",
+        "start_page": 87,
+        "end_page": 88,
+        "aliases": [
+            "جميز"
+        ]
+    },
+    "حب العزيز": {
+        "parent_name": "حب العزيز",
+        "start_page": 89,
+        "end_page": 89,
+        "aliases": []
+    },
+    "الهيل": {
+        "parent_name": "الهيل",
+        "start_page": 90,
+        "end_page": 90,
+        "aliases": [
+            "الحبهان",
+            "حبهان",
+            "هيل"
+        ]
+    },
+    "الحناء": {
+        "parent_name": "الحناء",
+        "start_page": 91,
+        "end_page": 92,
+        "aliases": [
+            "حناء"
+        ]
+    },
+    "الحنسل": {
+        "parent_name": "الحنسل",
+        "start_page": 93,
+        "end_page": 93,
+        "aliases": [
+            "حنسل"
+        ]
+    },
+    "الحلبة": {
+        "parent_name": "الحلبة",
+        "start_page": 94,
+        "end_page": 96,
+        "aliases": [
+            "حلبة"
+        ]
+    },
+    "الحمص": {
+        "parent_name": "الحمص",
+        "start_page": 97,
+        "end_page": 98,
+        "aliases": [
+            "حمص"
+        ]
+    },
+    "الخبيزة": {
+        "parent_name": "الخبيزة",
+        "start_page": 99,
+        "end_page": 100,
+        "aliases": [
+            "خبيزة"
+        ]
+    },
+    "الخروب": {
+        "parent_name": "الخروب",
+        "start_page": 101,
+        "end_page": 102,
+        "aliases": [
+            "خروب"
+        ]
+    },
+    "الخروع": {
+        "parent_name": "الخروع",
+        "start_page": 103,
+        "end_page": 104,
+        "aliases": [
+            "خروع"
+        ]
+    },
+    "الخردل الأبيض": {
+        "parent_name": "الخردل الأبيض",
+        "start_page": 105,
+        "end_page": 106,
+        "aliases": [
+            "خردل الأبيض"
+        ]
+    },
+    "الخزامى": {
+        "parent_name": "الخزامى",
+        "start_page": 107,
+        "end_page": 108,
+        "aliases": [
+            "خزامى"
+        ]
+    },
+    "الخس": {
+        "parent_name": "الخس",
+        "start_page": 109,
+        "end_page": 110,
+        "aliases": [
+            "خس"
+        ]
+    },
+    "الخلة": {
+        "parent_name": "الخلة",
+        "start_page": 111,
+        "end_page": 112,
+        "aliases": [
+            "خلة"
+        ]
+    },
+    "الخوخ": {
+        "parent_name": "الخوخ",
+        "start_page": 113,
+        "end_page": 113,
+        "aliases": [
+            "خوخ"
+        ]
+    },
+    "الخولنجان": {
+        "parent_name": "الخولنجان",
+        "start_page": 114,
+        "end_page": 114,
+        "aliases": [
+            "خولنجان"
+        ]
+    },
+    "الخيار": {
+        "parent_name": "الخيار",
+        "start_page": 115,
+        "end_page": 116,
+        "aliases": [
+            "خيار"
+        ]
+    },
+    "الدوم": {
+        "parent_name": "الدوم",
+        "start_page": 117,
+        "end_page": 117,
+        "aliases": [
+            "دوم"
+        ]
+    },
+    "الراوند": {
+        "parent_name": "الراوند",
+        "start_page": 118,
+        "end_page": 119,
+        "aliases": [
+            "راوند"
+        ]
+    },
+    "الرع رع أيوب": {
+        "parent_name": "الرع رع أيوب",
+        "start_page": 120,
+        "end_page": 120,
+        "aliases": [
+            "رع رع أيوب"
+        ]
+    },
+    "الرمان": {
+        "parent_name": "الرمان",
+        "start_page": 121,
+        "end_page": 122,
+        "aliases": [
+            "رمان"
+        ]
+    },
+    "الزربيح": {
+        "parent_name": "الزربيح",
+        "start_page": 123,
+        "end_page": 123,
+        "aliases": [
+            "زربيح"
+        ]
+    },
+    "الزعتر": {
+        "parent_name": "الزعتر",
+        "start_page": 124,
+        "end_page": 125,
+        "aliases": [
+            "زعتر"
+        ]
+    },
+    "الزعفران": {
+        "parent_name": "الزعفران",
+        "start_page": 126,
+        "end_page": 127,
+        "aliases": [
+            "زعفران"
+        ]
+    },
+    "الزنجبيل": {
+        "parent_name": "الزنجبيل",
+        "start_page": 128,
+        "end_page": 129,
+        "aliases": [
+            "زنجبيل"
+        ]
+    },
+    "الزيتون": {
+        "parent_name": "الزيتون",
+        "start_page": 130,
+        "end_page": 130,
+        "aliases": [
+            "زيتون"
+        ]
+    },
+    "السذاب": {
+        "parent_name": "السذاب",
+        "start_page": 131,
+        "end_page": 132,
+        "aliases": [
+            "سذاب"
+        ]
+    },
+    "السحلب": {
+        "parent_name": "السحلب",
+        "start_page": 133,
+        "end_page": 133,
+        "aliases": [
+            "سحلب"
+        ]
+    },
+    "السفرجل": {
+        "parent_name": "السفرجل",
+        "start_page": 134,
+        "end_page": 135,
+        "aliases": [
+            "سفرجل"
+        ]
+    },
+    "السلق": {
+        "parent_name": "السلق",
+        "start_page": 136,
+        "end_page": 137,
+        "aliases": [
+            "سلق"
+        ]
+    },
+    "السمسم": {
+        "parent_name": "السمسم",
+        "start_page": 138,
+        "end_page": 138,
+        "aliases": [
+            "سمسم"
+        ]
+    },
+    "السنط": {
+        "parent_name": "السنط",
+        "start_page": 139,
+        "end_page": 140,
+        "aliases": [
+            "السيسيبان",
+            "سيسيبان",
+            "سنط"
+        ]
+    },
+    "الشبت": {
+        "parent_name": "الشبت",
+        "start_page": 141,
+        "end_page": 142,
+        "aliases": [
+            "شبت"
+        ]
+    },
+    "الذرة": {
+        "parent_name": "الذرة",
+        "start_page": 143,
+        "end_page": 144,
+        "aliases": [
+            "ذرة"
+        ]
+    },
+    "الشمر": {
+        "parent_name": "الشمر",
+        "start_page": 145,
+        "end_page": 146,
+        "aliases": [
+            "شمر"
+        ]
+    },
+    "الشيح": {
+        "parent_name": "الشيح",
+        "start_page": 147,
+        "end_page": 147,
+        "aliases": [
+            "شيح"
+        ]
+    },
+    "الصبار": {
+        "parent_name": "الصبار",
+        "start_page": 148,
+        "end_page": 149,
+        "aliases": [
+            "صبار"
+        ]
+    },
+    "الصفصاف": {
+        "parent_name": "الصفصاف",
+        "start_page": 150,
+        "end_page": 151,
+        "aliases": [
+            "صفصاف"
+        ]
+    },
+    "العشار": {
+        "parent_name": "العشار",
+        "start_page": 152,
+        "end_page": 153,
+        "aliases": [
+            "عرق الذهب",
+            "عشار"
+        ]
+    },
+    "العرعر": {
+        "parent_name": "العرعر",
+        "start_page": 154,
+        "end_page": 155,
+        "aliases": [
+            "عرعر"
+        ]
+    },
+    "العرقسوس": {
+        "parent_name": "العرقسوس",
+        "start_page": 156,
+        "end_page": 157,
+        "aliases": [
+            "عرقسوس"
+        ]
+    },
+    "عروق الصباغين": {
+        "parent_name": "عروق الصباغين",
+        "start_page": 158,
+        "end_page": 158,
+        "aliases": []
+    },
+    "العشبة": {
+        "parent_name": "العشبة",
+        "start_page": 159,
+        "end_page": 160,
+        "aliases": [
+            "عشبة"
+        ]
+    },
+    "غذاء ملكات النحل": {
+        "parent_name": "غذاء ملكات النحل",
+        "start_page": 161,
+        "end_page": 162,
+        "aliases": []
+    },
+    "الفجل": {
+        "parent_name": "الفجل",
+        "start_page": 163,
+        "end_page": 164,
+        "aliases": [
+            "فجل"
+        ]
+    },
+    "الفلفل الأسود": {
+        "parent_name": "الفلفل الأسود",
+        "start_page": 165,
+        "end_page": 165,
+        "aliases": [
+            "فلفل الأسود"
+        ]
+    },
+    "الفلفل الأحمر": {
+        "parent_name": "الفلفل الأحمر",
+        "start_page": 166,
+        "end_page": 166,
+        "aliases": [
+            "الشطة",
+            "شطة",
+            "فلفل الأحمر"
+        ]
+    },
+    "الفلية": {
+        "parent_name": "الفلية",
+        "start_page": 167,
+        "end_page": 167,
+        "aliases": [
+            "فلية"
+        ]
+    },
+    "القرفة": {
+        "parent_name": "القرفة",
+        "start_page": 168,
+        "end_page": 170,
+        "aliases": [
+            "قرفة"
+        ]
+    },
+    "قصب الزريرة": {
+        "parent_name": "قصب الزريرة",
+        "start_page": 171,
+        "end_page": 171,
+        "aliases": []
+    },
+    "قصب السكر": {
+        "parent_name": "قصب السكر",
+        "start_page": 172,
+        "end_page": 172,
+        "aliases": []
+    },
+    "القنطريون": {
+        "parent_name": "القنطريون",
+        "start_page": 173,
+        "end_page": 174,
+        "aliases": [
+            "قنطريون"
+        ]
+    },
+    "الكافور": {
+        "parent_name": "الكافور",
+        "start_page": 175,
+        "end_page": 176,
+        "aliases": [
+            "كافور"
+        ]
+    },
+    "الكبريت النباتي": {
+        "parent_name": "الكبريت النباتي",
+        "start_page": 177,
+        "end_page": 177,
+        "aliases": [
+            "كبريت النباتي"
+        ]
+    },
+    "الكتان": {
+        "parent_name": "الكتان",
+        "start_page": 178,
+        "end_page": 179,
+        "aliases": [
+            "كتان"
+        ]
+    },
+    "الكرات": {
+        "parent_name": "الكرات",
+        "start_page": 180,
+        "end_page": 180,
+        "aliases": [
+            "كرات"
+        ]
+    },
+    "الكراوية": {
+        "parent_name": "الكراوية",
+        "start_page": 181,
+        "end_page": 182,
+        "aliases": [
+            "كراوية"
+        ]
+    },
+    "الكرفس": {
+        "parent_name": "الكرفس",
+        "start_page": 183,
+        "end_page": 184,
+        "aliases": [
+            "كرفس"
+        ]
+    },
+    "الكركدية": {
+        "parent_name": "الكركدية",
+        "start_page": 185,
+        "end_page": 186,
+        "aliases": [
+            "الكوجاراتي",
+            "كوجاراتي",
+            "كركدية"
+        ]
+    },
+    "الكركم": {
+        "parent_name": "الكركم",
+        "start_page": 187,
+        "end_page": 187,
+        "aliases": [
+            "كركم"
+        ]
+    },
+    "الكرنب": {
+        "parent_name": "الكرنب",
+        "start_page": 188,
+        "end_page": 188,
+        "aliases": [
+            "كرنب"
+        ]
+    },
+    "الكزبرة": {
+        "parent_name": "الكزبرة",
+        "start_page": 189,
+        "end_page": 190,
+        "aliases": [
+            "كزبرة"
+        ]
+    },
+    "الكمون": {
+        "parent_name": "الكمون",
+        "start_page": 191,
+        "end_page": 192,
+        "aliases": [
+            "كمون"
+        ]
+    },
+    "كيس الراعي": {
+        "parent_name": "كيس الراعي",
+        "start_page": 193,
+        "end_page": 194,
+        "aliases": []
+    },
+    "اللبان الذكر": {
+        "parent_name": "اللبان الذكر",
+        "start_page": 195,
+        "end_page": 196,
+        "aliases": [
+            "اللبان الشحري",
+            "لبان الشحري",
+            "لبان الذكر"
+        ]
+    },
+    "الحلاح": {
+        "parent_name": "الحلاح",
+        "start_page": 197,
+        "end_page": 197,
+        "aliases": [
+            "حلاح"
+        ]
+    },
+    "الليمون": {
+        "parent_name": "الليمون",
+        "start_page": 198,
+        "end_page": 200,
+        "aliases": [
+            "ليمون"
+        ]
+    },
+    "لسان الحمل": {
+        "parent_name": "لسان الحمل",
+        "start_page": 201,
+        "end_page": 202,
+        "aliases": [
+            "آذان الجدي"
+        ]
+    },
+    "المحلب": {
+        "parent_name": "المحلب",
+        "start_page": 203,
+        "end_page": 203,
+        "aliases": [
+            "محلب"
+        ]
+    },
+    "المر": {
+        "parent_name": "المر",
+        "start_page": 204,
+        "end_page": 205,
+        "aliases": [
+            "مر"
+        ]
+    },
+    "المريمية": {
+        "parent_name": "المريمية",
+        "start_page": 206,
+        "end_page": 207,
+        "aliases": [
+            "مريمية"
+        ]
+    },
+    "المشمش": {
+        "parent_name": "المشمش",
+        "start_page": 208,
+        "end_page": 208,
+        "aliases": [
+            "مشمش"
+        ]
+    },
+    "المصطكى": {
+        "parent_name": "المصطكى",
+        "start_page": 209,
+        "end_page": 209,
+        "aliases": [
+            "المستكة",
+            "مستكة",
+            "مصطكى"
+        ]
+    },
+    "الميعة": {
+        "parent_name": "الميعة",
+        "start_page": 210,
+        "end_page": 210,
+        "aliases": [
+            "ميعة"
+        ]
+    },
+    "النبق": {
+        "parent_name": "النبق",
+        "start_page": 211,
+        "end_page": 211,
+        "aliases": [
+            "نبق"
+        ]
+    },
+    "النعناع البلدي": {
+        "parent_name": "النعناع البلدي",
+        "start_page": 212,
+        "end_page": 213,
+        "aliases": [
+            "نعناع البلدي"
+        ]
+    },
+    "الهليلج": {
+        "parent_name": "الهليلج",
+        "start_page": 214,
+        "end_page": 214,
+        "aliases": [
+            "هليلج"
+        ]
+    },
+    "الهليون": {
+        "parent_name": "الهليون",
+        "start_page": 215,
+        "end_page": 216,
+        "aliases": [
+            "هليون"
+        ]
+    },
+    "الشيكوريا": {
+        "parent_name": "الشيكوريا",
+        "start_page": 217,
+        "end_page": 218,
+        "aliases": [
+            "شيكوريا"
+        ]
+    },
+    "الهندي الشعير": {
+        "parent_name": "الهندي الشعير",
+        "start_page": 219,
+        "end_page": 219,
+        "aliases": [
+            "هندي الشعير"
+        ]
+    },
+    "الينسون": {
+        "parent_name": "الينسون",
+        "start_page": 220,
+        "end_page": 221,
+        "aliases": [
+            "ينسون"
+        ]
+    },
+    "دليل العلاج بالأعشاب": {
+        "parent_name": "دليل العلاج بالأعشاب",
+        "start_page": 222,
+        "end_page": 238,
+        "aliases": []
+    }
+}

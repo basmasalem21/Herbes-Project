@@ -9,7 +9,6 @@ venv/
 
 .ipynb_checkpoints/
 
-Raw_Data/
 Data_Ingestion/Images/
 
 *.pdf
