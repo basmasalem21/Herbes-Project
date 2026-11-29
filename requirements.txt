@@ -1,0 +1,14 @@
+PyMuPDF
+Pillow
+torch
+transformers
+accelerate
+sentence-transformers
+chromadb
+streamlit
+langchain
+langchain-google-genai
+langchain-groq 
+langchain-openai 
+openai
+python-dotenv
