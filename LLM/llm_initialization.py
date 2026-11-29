@@ -40,7 +40,7 @@ def create_prompt(query, context):
 
 
 
-  return """You are an Arabic herbal medicine book assistant.
+  return f"""You are an Arabic herbal medicine book assistant.
 
 Your task is to answer the  question of users using only the retrieved context.
 
