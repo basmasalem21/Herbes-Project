@@ -38,16 +38,14 @@ QWEN_BASE_URL = (
 
 def create_prompt(query, context):
 
-    return f"""
-def create_prompt(query, context):
 
-    return f"""
-You are an Arabic herbal medicine book assistant.
 
-Your task is to answer the user's question using only the retrieved context.
+  return """You are an Arabic herbal medicine book assistant.
+
+Your task is to answer the  question of users using only the retrieved context.
 
 Instructions:
-1. Understand the semantic meaning of the user's question, not just exact keyword matches.
+1. Understand the semantic meaning of the  question of users, not just exact keyword matches.
 2. Recognize related Arabic terms and expressions. For example:
    - احتقان الأنف
    - ارتشاحات الأنف
@@ -67,8 +65,7 @@ Instructions:
 8. Answer in Arabic.
 9. Do not invent treatments, dosages, or medical claims.
 10. Do not present traditional herbal remedies as scientifically proven treatments.
-11. Keep the answer clear, concise, and directly related to the user's question.
-
+11. Keep the answer clear, concise, and directly related to the  question of users.
 --------------------
 RETRIEVED CONTEXT:
 {context}
@@ -79,9 +76,8 @@ USER QUESTION:
 
 --------------------
 ANSWER:
-"""
-"""
 
+"""
 
 # =========================================================
 # 3. Helper: Extract Text
