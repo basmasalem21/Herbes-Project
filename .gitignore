@@ -9,7 +9,6 @@ venv/
 
 .ipynb_checkpoints/
 
-Vector_Database/Hierarchical_ChromaDB/
 Raw_Data/
 Data_Ingestion/Images/
 
