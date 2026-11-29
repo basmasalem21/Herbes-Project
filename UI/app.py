@@ -374,9 +374,9 @@ def submit_from_enter() -> None:
 st.markdown('<div class="section-title">🌱 جربي تسألي</div>', unsafe_allow_html=True)
 
 suggested_questions = [
-    ("🍯", "ما فوائد العسل؟"),
-    ("🧄", "ما فوائد الثوم؟"),
-    ("🌼", "ما استخدامات البابونج؟"),
+    ("", "ما علاج الكحة"),
+    ("🍯", "ما فوائد العسل"),
+    ("", "ما علاج احتقان الانف"),
 ]
 
 cols = st.columns(len(suggested_questions))
